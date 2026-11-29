@@ -1,0 +1,16 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      python: 3.12
+  build:
+    commands:
+      - echo "Installing dependencies"
+      - pip install -r requirements.txt
+      - echo "Checking app syntax"
+      - python -m py_compile app.py
+
+artifacts:
+  files:
+    - '**/*'
