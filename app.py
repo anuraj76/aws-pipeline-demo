@@ -1,7 +1,7 @@
 import streamlit as st
 
 # Change this colour to test the pipeline later
-BACKGROUND_COLOUR = "#E8F4FD"
+BACKGROUND_COLOUR = "#FDE8E8"
 
 st.markdown(
     f"""
